@@ -1,0 +1,872 @@
+{
+  "announcement": {
+    "enabled": true,
+    "text": "银河数联 V4.0 全新发布！支持3D数字孪生、大屏可视化、智慧城市等场景，立即体验全新功能！",
+    "link": "#hero",
+    "linkText": "立即体验",
+    "bgColor": "#1a73e8",
+    "textColor": "#ffffff"
+  },
+  "navigation": {
+    "logo": {
+      "text": "银河数联",
+      "image": "/images/footer/company-logo.png",
+      "alt": "银河数联Logo"
+    },
+    "menuItems": [
+      { "label": "首页", "link": "#hero", "active": true },
+      { "label": "产品功能", "link": "#core-features" },
+      { "label": "行业方案", "link": "#industry-experience" },
+      { "label": "模板中心", "link": "#templates" },
+      { "label": "客户案例", "link": "#customer-cases" },
+      { "label": "教程文档", "link": "#tutorials" },
+      { "label": "定制服务", "link": "#custom-service" }
+    ],
+    "buttons": [
+      { "label": "免费下载", "link": "#cta", "type": "primary" },
+      { "label": "在线演示", "link": "#", "type": "secondary" }
+    ]
+  },
+  "hero": {
+    "title": "全流程定制！一站式数字孪生全案项目交付",
+    "subtitle": "可视化大屏 三维地图 GIS 融合 全场景数字孪生落地",
+    "description": "专注数字孪生项目定制化落地，提供从需求调研、高精三维场景建模、多源实时数据对接、业务逻辑开发，到部署上线、全周期运维的一站式服务，让数字孪生深度贴合业务场景，真正实现数据驱动决策。",
+    "primaryBtn": { "text": "项目咨询", "link": "#contact" },
+    "secondaryBtn": { "text": "案例查看", "link": "#customer-cases" },
+    "videoUrl": "",
+    "backgroundImage": "/images/hero/hero-bg.jpg",
+    "productImage": "/images/hero/hero-product-preview.jpg",
+    "videoCover": "/images/hero/hero-video-cover.jpg",
+    "tags": ["智慧园区", "智慧楼宇", "工业孪生", "城市治理", "交通水利"],
+    "stats": [
+      { "number": "100+", "label": "项目交付" },
+      { "number": "50+", "label": "行业覆盖" },
+      { "number": "99%", "label": "客户满意度" }
+    ]
+  },
+  "productCards": {
+    "title": "三大核心产品",
+    "subtitle": "满足不同场景的数据可视化需求",
+    "cards": [
+      {
+        "icon": "📊",
+        "title": "数据大屏",
+        "description": "零代码拖拽搭建专业数据大屏，支持实时数据接入，50+图表组件，一键生成炫酷可视化效果",
+        "features": ["拖拽式编辑器", "50+图表组件", "实时数据刷新", "多屏适配"],
+        "image": "/images/product/product-card-free.jpg",
+        "badge": "/images/product/badge-new.png",
+        "link": "#core-features"
+      },
+      {
+        "icon": "🏗️",
+        "title": "3D数字孪生",
+        "description": "基于WebGL的3D可视化引擎，支持建筑、园区、城市的数字孪生建模与实时数据驱动",
+        "features": ["WebGL 3D引擎", "数字孪生建模", "实时数据驱动", "交互式漫游"],
+        "image": "/images/product/product-card-3d.jpg",
+        "badge": "/images/product/badge-free.png",
+        "link": "#core-features"
+      },
+      {
+        "icon": "🌐",
+        "title": "智慧城市",
+        "description": "面向城市管理的综合可视化解决方案，整合GIS地图、IoT数据、业务系统，构建城市大脑",
+        "features": ["GIS地图集成", "IoT数据接入", "城市大脑", "多源数据融合"],
+        "image": "/images/product/product-card-csaas.jpg",
+        "badge": "/images/product/badge-service.png",
+        "link": "#core-features"
+      }
+    ]
+  },
+  "industryExperience": {
+    "title": "行业经验",
+    "subtitle": "深耕50+行业，提供专业的可视化解决方案",
+    "industries": [
+      {
+        "icon": "🏭",
+        "name": "智慧工厂",
+        "description": "生产线监控、设备管理、能耗分析、质量追溯等工厂全场景可视化"
+      },
+      {
+        "icon": "🏙️",
+        "name": "智慧城市",
+        "description": "城市运行态势感知、交通监控、环境监测、应急指挥等城市管理可视化"
+      },
+      {
+        "icon": "🏥",
+        "name": "智慧医疗",
+        "description": "医院运营分析、门诊流量监控、医疗资源调配、公共卫生监测等医疗可视化"
+      },
+      {
+        "icon": "🏫",
+        "name": "智慧教育",
+        "description": "校园安全监控、教学资源分析、学生行为画像、教育质量评估等教育可视化"
+      },
+      {
+        "icon": "🚗",
+        "name": "智慧交通",
+        "description": "交通流量监控、路况分析、信号灯优化、公共交通管理等交通可视化"
+      },
+      {
+        "icon": "⚡",
+        "name": "智慧能源",
+        "description": "电力负荷监测、新能源管理、碳排放分析、能源调度等能源可视化"
+      },
+      {
+        "icon": "🏪",
+        "name": "智慧零售",
+        "description": "销售数据分析、门店运营监控、库存管理、消费者画像等零售可视化"
+      },
+      {
+        "icon": "🌾",
+        "name": "智慧农业",
+        "description": "农田环境监测、作物生长分析、灌溉管理、产量预测等农业可视化"
+      }
+    ],
+    "industryIcons": {
+      "cityBuilding": "/images/industry/industry-city-building.png",
+      "agriculture": "/images/industry/industry-agriculture.png",
+      "waterConservancy": "/images/industry/industry-water-conservancy.png",
+      "otherCases": "/images/industry/industry-other-cases.png"
+    },
+    "tabs": [
+      {
+        "id": "smart-park",
+        "label": "智慧园区",
+        "icon": "building",
+        "description": "高度融合园区多种数据资源，运用3D技术制作园区三维模型，对园区产业、资产、基础设施、能效、安防等领域的关键指标进行综合监测分析，打造智慧园区管理一张图，实现更加高效科学的园区管理。",
+        "images": [
+          "/images/industry/building-1.png",
+          "/images/industry/building-2.png",
+          "/images/industry/building-3.png"
+        ]
+      },
+      {
+        "id": "smart-factory",
+        "label": "智慧工厂",
+        "icon": "factory",
+        "description": "通过数字孪生技术，整合工厂各个系统的数据源，将工厂内部数据、IOT设备数据与工厂三维空间数据相结合，对厂区、厂房、生产线进行统一管理，提升数据维度，实现更加精细化的工厂管理。",
+        "images": [
+          "/images/industry/plant-1.png",
+          "/images/industry/plant-2.png",
+          "/images/industry/plant-3.png"
+        ]
+      },
+      {
+        "id": "smart-transport",
+        "label": "智慧交通",
+        "icon": "transport",
+        "description": "运用大数据、AI和数字孪生技术，对城市交通流量、路况、公共交通进行实时监测和智能调度，构建智慧交通管理体系。",
+        "images": [
+          "/images/industry/transport-1.png",
+          "/images/industry/transport-2.png",
+          "/images/industry/transport-3.png"
+        ]
+      }
+    ]
+  },
+  "diyVsCustom": {
+    "title": "DIY自助搭建 vs 定制开发",
+    "subtitle": "两种模式，灵活选择，满足不同需求",
+    "leftImage": "/images/product/diy-vs-custom-left.jpg",
+    "rightImage": "/images/product/diy-vs-custom-right.jpg",
+    "middleImage": "/images/product/diy-vs-custom-middle.jpg",
+    "comparison": [
+      {
+        "feature": "开发周期",
+        "diy": "1-3天",
+        "custom": "2-8周"
+      },
+      {
+        "feature": "开发成本",
+        "diy": "免费/低成本",
+        "custom": "按需报价"
+      },
+      {
+        "feature": "技术门槛",
+        "diy": "零代码，拖拽操作",
+        "custom": "无需技术能力"
+      },
+      {
+        "feature": "定制程度",
+        "diy": "模板+组件灵活组合",
+        "custom": "100%按需定制"
+      },
+      {
+        "feature": "维护更新",
+        "diy": "自主维护，随时修改",
+        "custom": "提供长期维护服务"
+      },
+      {
+        "feature": "适用场景",
+        "diy": "标准大屏、常规报表",
+        "custom": "复杂业务、特殊需求"
+      }
+    ],
+    "diyCta": { "text": "立即DIY搭建", "link": "#" },
+    "customCta": { "text": "咨询定制方案", "link": "#custom-service" }
+  },
+  "coreFeatures": {
+    "title": "核心功能",
+    "subtitle": "强大的功能体系，让数据可视化变得简单高效",
+    "features": [
+      {
+        "icon": "🎨",
+        "title": "拖拽式编辑器",
+        "description": "直观的拖拽操作界面，所见即所得，无需任何编程基础即可创建专业大屏",
+        "image": "/images/core-function/core-func-1.png"
+      },
+      {
+        "icon": "📈",
+        "title": "丰富图表组件",
+        "description": "50+种图表类型，包括折线图、柱状图、饼图、散点图、热力图、雷达图等",
+        "image": "/images/core-function/core-func-2.png"
+      },
+      {
+        "icon": "🌐",
+        "title": "3D可视化引擎",
+        "description": "基于WebGL的高性能3D渲染引擎，支持3D模型导入、场景搭建和实时交互",
+        "image": "/images/core-function/core-func-3.png"
+      },
+      {
+        "icon": "🔗",
+        "title": "多数据源接入",
+        "description": "支持MySQL、PostgreSQL、API接口、Excel、CSV等多种数据源，实时数据刷新"
+      },
+      {
+        "icon": "📱",
+        "title": "多端自适应",
+        "description": "一次设计，多端适配，支持PC大屏、平板、手机等不同分辨率设备"
+      },
+      {
+        "icon": "🔒",
+        "title": "安全私有化部署",
+        "description": "支持本地化部署和私有云部署，数据不出企业，满足安全合规要求"
+      },
+      {
+        "icon": "🤖",
+        "title": "AI智能分析",
+        "description": "内置AI分析引擎，自动识别数据趋势和异常，智能推荐最佳可视化方案"
+      },
+      {
+        "icon": "👥",
+        "title": "团队协作",
+        "description": "支持多人协作编辑，权限管理，版本控制，企业级团队协作体验"
+      }
+    ]
+  },
+  "featureDetails": {
+    "title": "功能详情",
+    "subtitle": "深入了解银河数联的强大功能",
+    "tabs": [
+      {
+        "id": "charts",
+        "label": "图表组件",
+        "icon": "📊",
+        "image": "/images/core-function/core-func-4.png",
+        "description": "提供50+种专业图表组件，涵盖基础图表、高级图表、3D图表等，满足各种数据展示需求",
+        "highlights": [
+          "基础图表：折线图、柱状图、饼图、环形图、散点图等",
+          "高级图表：热力图、桑基图、旭日图、水波图、词云等",
+          "3D图表：3D柱状图、3D曲面图、3D散点图等",
+          "地图图表：百度地图、高德地图、3D地球等",
+          "自定义组件：支持自定义SVG组件和HTML组件"
+        ]
+      },
+      {
+        "id": "data-source",
+        "label": "数据接入",
+        "icon": "🔗",
+        "image": "/images/core-function/core-func-5.png",
+        "description": "灵活的数据接入方案，支持多种数据源类型，实时数据驱动可视化效果",
+        "highlights": [
+          "关系型数据库：MySQL、PostgreSQL、SQL Server、Oracle",
+          "API接口：RESTful API、WebSocket实时推送",
+          "文件数据：Excel、CSV、JSON、XML",
+          "大数据平台：Hadoop、Spark、Elasticsearch",
+          "IoT设备：MQTT、Modbus、OPC UA协议支持"
+        ]
+      },
+      {
+        "id": "3d-engine",
+        "label": "3D模型导入",
+        "icon": "🏗️",
+        "image": "/images/core-function/core-func-6.png",
+        "description": "基于WebGL的高性能3D渲染引擎，支持数字孪生场景搭建和实时交互",
+        "highlights": [
+          "支持glTF、OBJ、FBX等主流3D模型格式导入",
+          "PBR物理材质渲染，真实感光影效果",
+          "实时数据驱动3D场景中的对象状态",
+          "支持第一人称/第三人称漫游交互",
+          "高性能渲染，万级多边形场景流畅运行"
+        ],
+        "formatIcons": [
+          "/images/core-function/model-3d.png",
+          "/images/core-function/rvt.png",
+          "/images/core-function/FBX.png",
+          "/images/core-function/SPLAT.png",
+          "/images/core-function/OBJ.png",
+          "/images/core-function/STL.png"
+        ]
+      },
+      {
+        "id": "theme",
+        "label": "GIS接入",
+        "icon": "🎨",
+        "image": "/images/core-function/GIS.jpg",
+        "description": "丰富的主题模板和样式配置，一键切换暗色/亮色主题，自定义品牌风格",
+        "highlights": [
+          "100+预设主题模板，覆盖科技、商务、简约等风格",
+          "支持暗色/亮色模式一键切换",
+          "自定义品牌色、字体、背景等样式",
+          "主题编辑器，可视化调整每个细节",
+          "支持导入导出主题配置"
+        ]
+      }
+    ]
+  },
+  "tutorials": {
+    "title": "教程与文档",
+    "subtitle": "从入门到精通，全面的教程文档助您快速上手",
+    "videoCover": "/images/tutorial/tutorial-newperson.png",
+    "videoIcon": "/images/tutorial/video-icon.png",
+    "categories": [
+      {
+        "name": "快速入门",
+        "icon": "🚀",
+        "tutorials": [
+          { "title": "5分钟创建第一个数据大屏", "duration": "5分钟", "level": "入门" },
+          { "title": "数据源配置指南", "duration": "10分钟", "level": "入门" },
+          { "title": "图表组件使用教程", "duration": "15分钟", "level": "入门" },
+          { "title": "大屏发布与分享", "duration": "5分钟", "level": "入门" }
+        ]
+      },
+      {
+        "name": "进阶教程",
+        "icon": "📚",
+        "tutorials": [
+          { "title": "3D场景搭建实战", "duration": "30分钟", "level": "进阶" },
+          { "title": "实时数据接入与刷新", "duration": "20分钟", "level": "进阶" },
+          { "title": "自定义组件开发", "duration": "45分钟", "level": "进阶" },
+          { "title": "大屏性能优化技巧", "duration": "15分钟", "level": "进阶" }
+        ]
+      },
+      {
+        "name": "高级应用",
+        "icon": "🎓",
+        "tutorials": [
+          { "title": "数字孪生项目实战", "duration": "60分钟", "level": "高级" },
+          { "title": "私有化部署完整指南", "duration": "30分钟", "level": "高级" },
+          { "title": "API二次开发", "duration": "45分钟", "level": "高级" },
+          { "title": "企业级权限管理配置", "duration": "20分钟", "level": "高级" }
+        ]
+      }
+    ]
+  },
+  "templates": {
+    "title": "模板中心",
+    "subtitle": "海量精选模板，一键套用，快速创建专业大屏",
+    "categories": [
+      {
+        "name": "数据大屏",
+        "templates": [
+          { "name": "企业运营数据大屏", "image": "/images/template/template-1.jpg", "tags": ["企业", "运营"] },
+          { "name": "销售业绩监控大屏", "image": "/images/template/template-2.jpg", "tags": ["销售", "监控"] },
+          { "name": "项目管理驾驶舱", "image": "/images/template/template-3.jpg", "tags": ["项目", "管理"] },
+          { "name": "财务数据分析大屏", "image": "/images/template/template-4.jpg", "tags": ["财务", "分析"] }
+        ]
+      },
+      {
+        "name": "3D可视化",
+        "templates": [
+          { "name": "智慧园区3D大屏", "image": "/images/template/template-5.jpg", "tags": ["园区", "3D"] },
+          { "name": "智慧工厂3D监控", "image": "/images/template/template-6.jpg", "tags": ["工厂", "3D"] },
+          { "name": "3D地球数据展示", "image": "/images/template/template-7.jpg", "tags": ["地球", "数据"] },
+          { "name": "建筑BIM可视化", "image": "/images/template/template-8.jpg", "tags": ["建筑", "BIM"] }
+        ]
+      },
+      {
+        "name": "行业方案",
+        "templates": [
+          { "name": "智慧城市综合大屏", "image": "/images/template/template-1.jpg", "tags": ["城市", "综合"] },
+          { "name": "交通态势监控大屏", "image": "/images/template/template-2.jpg", "tags": ["交通", "监控"] },
+          { "name": "环境监测数据大屏", "image": "/images/template/template-3.jpg", "tags": ["环境", "监测"] },
+          { "name": "应急指挥调度大屏", "image": "/images/template/template-4.jpg", "tags": ["应急", "指挥"] }
+        ]
+      }
+    ]
+  },
+  "models": {
+    "title": "3D模型素材库",
+    "subtitle": "丰富的3D模型资源，助力数字孪生场景快速搭建",
+    "categories": [
+      {
+        "name": "建筑模型",
+        "count": 200,
+        "models": [
+          { "name": "现代办公楼", "image": "/images/model/model-1.png", "format": "glTF" },
+          { "name": "工业厂房", "image": "/images/model/model-2.png", "format": "glTF" },
+          { "name": "住宅小区", "image": "/images/model/model-3.png", "format": "glTF" }
+        ]
+      },
+      {
+        "name": "设备模型",
+        "count": 150,
+        "models": [
+          { "name": "服务器机柜", "image": "/images/model/model-4.png", "format": "glTF" },
+          { "name": "监控摄像头", "image": "/images/model/model-5.png", "format": "glTF" },
+          { "name": "工业机器人", "image": "/images/model/model-6.png", "format": "glTF" }
+        ]
+      },
+      {
+        "name": "环境模型",
+        "count": 100,
+        "models": [
+          { "name": "城市道路", "image": "/images/model/model-7.png", "format": "glTF" },
+          { "name": "绿化植被", "image": "/images/model/model-8.png", "format": "glTF" },
+          { "name": "地形地貌", "image": "/images/model/model-1.png", "format": "glTF" }
+        ]
+      }
+    ]
+  },
+  "themes": {
+    "title": "主题展示",
+    "subtitle": "多种风格主题，一键切换，打造专属视觉体验",
+    "items": [
+      {
+        "name": "深蓝科技",
+        "image": "/images/theme/theme-business.svg",
+        "style": "科技风",
+        "colors": ["#0a1628", "#1a73e8", "#00d4ff"]
+      },
+      {
+        "name": "暗夜紫金",
+        "image": "/images/theme/theme-exclusive.svg",
+        "style": "高端风",
+        "colors": ["#1a0a2e", "#7c3aed", "#fbbf24"]
+      },
+      {
+        "name": "简约商务",
+        "image": "/images/theme/theme-business.svg",
+        "style": "商务风",
+        "colors": ["#ffffff", "#374151", "#3b82f6"]
+      },
+      {
+        "name": "活力橙红",
+        "image": "/images/theme/theme-exclusive.svg",
+        "style": "活力风",
+        "colors": ["#1a1a2e", "#f97316", "#ef4444"]
+      },
+      {
+        "name": "清新自然",
+        "image": "/images/theme/theme-business.svg",
+        "style": "自然风",
+        "colors": ["#f0fdf4", "#22c55e", "#14b8a6"]
+      },
+      {
+        "name": "星空宇宙",
+        "image": "/images/theme/matrix-top-img.png",
+        "style": "宇宙风",
+        "colors": ["#0f0f23", "#6366f1", "#ec4899"]
+      }
+    ]
+  },
+  "customService": {
+    "title": "定制服务",
+    "subtitle": "专业的团队为您提供一对一的定制化解决方案",
+    "description": "从需求分析到项目交付，提供全流程的定制化服务，确保项目高质量落地",
+    "process": [
+      {
+        "step": 1,
+        "title": "需求沟通",
+        "description": "深入了解业务需求，明确项目目标和交付标准"
+      },
+      {
+        "step": 2,
+        "title": "方案设计",
+        "description": "根据需求制定技术方案和视觉设计方案"
+      },
+      {
+        "step": 3,
+        "title": "开发实施",
+        "description": "专业团队进行开发实施，定期同步项目进度"
+      },
+      {
+        "step": 4,
+        "title": "测试验收",
+        "description": "严格的测试流程，确保交付质量"
+      },
+      {
+        "step": 5,
+        "title": "部署上线",
+        "description": "协助部署上线，确保系统稳定运行"
+      },
+      {
+        "step": 6,
+        "title": "售后维护",
+        "description": "提供长期技术支持和维护服务"
+      }
+    ],
+    "advantages": [
+      "10年+可视化行业经验",
+      "200+专业设计师和开发团队",
+      "1000+成功项目案例",
+      "7x24小时技术支持",
+      "项目交付率100%",
+      "客户满意度98%以上"
+    ],
+    "cta": { "text": "立即咨询定制方案", "link": "#" }
+  },
+  "productMatrix": {
+    "title": "产品版本对比",
+    "subtitle": "选择最适合您的版本",
+    "versions": [
+      {
+        "name": "免费版",
+        "price": "免费",
+        "period": "",
+        "description": "适合个人学习和简单使用",
+        "features": [
+          { "name": "基础图表组件", "included": true },
+          { "name": "5个大屏项目", "included": true },
+          { "name": "基础模板", "included": true },
+          { "name": "Excel/CSV数据接入", "included": true },
+          { "name": "3D可视化引擎", "included": false },
+          { "name": "API数据接入", "included": false },
+          { "name": "团队协作", "included": false },
+          { "name": "私有化部署", "included": false },
+          { "name": "技术支持", "included": false }
+        ],
+        "cta": { "text": "免费下载", "link": "#", "type": "secondary" }
+      },
+      {
+        "name": "专业版",
+        "price": "¥299",
+        "period": "/月",
+        "description": "适合中小企业和团队使用",
+        "popular": true,
+        "features": [
+          { "name": "全部图表组件", "included": true },
+          { "name": "无限大屏项目", "included": true },
+          { "name": "全部模板", "included": true },
+          { "name": "全部数据源接入", "included": true },
+          { "name": "3D可视化引擎", "included": true },
+          { "name": "API数据接入", "included": true },
+          { "name": "5人团队协作", "included": true },
+          { "name": "私有化部署", "included": false },
+          { "name": "在线技术支持", "included": true }
+        ],
+        "cta": { "text": "立即购买", "link": "#", "type": "primary" }
+      },
+      {
+        "name": "企业版",
+        "price": "¥899",
+        "period": "/月",
+        "description": "适合大型企业和政府机构",
+        "features": [
+          { "name": "全部图表组件", "included": true },
+          { "name": "无限大屏项目", "included": true },
+          { "name": "全部模板+定制模板", "included": true },
+          { "name": "全部数据源接入", "included": true },
+          { "name": "3D可视化引擎", "included": true },
+          { "name": "API数据接入", "included": true },
+          { "name": "无限团队协作", "included": true },
+          { "name": "私有化部署", "included": true },
+          { "name": "7x24专属技术支持", "included": true }
+        ],
+        "cta": { "text": "联系销售", "link": "#", "type": "secondary" }
+      }
+    ]
+  },
+  "customerCases": {
+    "title": "客户案例",
+    "subtitle": "来自各行业客户的真实案例，见证银河数联的实力",
+    "cases": [
+      {
+        "company": "某大型制造企业",
+        "industry": "智慧工厂",
+        "image": "/images/customer/logo-cetc.png",
+        "description": "为该企业搭建了覆盖全生产线的数字孪生可视化平台，实现设备状态实时监控、生产数据分析和能耗管理，生产效率提升30%",
+        "tags": ["数字孪生", "生产监控", "能耗管理"]
+      },
+      {
+        "company": "某市政务服务大厅",
+        "industry": "智慧城市",
+        "image": "/images/customer/logo-byd.png",
+        "description": "构建城市运行管理中心大屏，整合交通、环保、市政等多源数据，实现城市态势一屏统览，决策效率提升50%",
+        "tags": ["城市大脑", "多源数据", "态势感知"]
+      },
+      {
+        "company": "某三甲医院",
+        "industry": "智慧医疗",
+        "image": "/images/customer/logo-seven-cow.png",
+        "description": "打造医院运营管理可视化平台，实时监控门诊量、床位使用率、医疗资源分布等关键指标，资源利用率提升25%",
+        "tags": ["运营分析", "资源管理", "实时监控"]
+      },
+      {
+        "company": "某能源集团",
+        "industry": "智慧能源",
+        "image": "/images/customer/logo-cetc.png",
+        "description": "建设新能源监控中心大屏，实现光伏、风电等新能源站的远程监控和发电量预测，运维成本降低40%",
+        "tags": ["新能源", "远程监控", "预测分析"]
+      },
+      {
+        "company": "某连锁零售集团",
+        "industry": "智慧零售",
+        "image": "/images/customer/logo-byd.png",
+        "description": "搭建全国门店运营数据大屏，实时展示销售数据、库存状态、客流分析等，帮助管理层快速做出经营决策",
+        "tags": ["销售分析", "库存管理", "客流分析"]
+      },
+      {
+        "company": "某高校",
+        "industry": "智慧教育",
+        "image": "/images/customer/logo-seven-cow.png",
+        "description": "构建智慧校园数据可视化平台，整合教学、科研、后勤等多维度数据，提升校园管理精细化水平",
+        "tags": ["智慧校园", "数据分析", "精细管理"]
+      }
+    ],
+    "partnerLogos": [
+      "/images/customer/logo-1.png",
+      "/images/customer/logo-2.png",
+      "/images/customer/logo-3.png",
+      "/images/customer/logo-4.png",
+      "/images/customer/logo-5.png",
+      "/images/customer/logo-6.png",
+      "/images/customer/logo-7.png",
+      "/images/customer/logo-8.png"
+    ]
+  },
+  "certifications": {
+    "title": "安全与认证",
+    "subtitle": "通过多项权威认证，保障数据安全与系统可靠",
+    "icpBadge": "/images/security/icp-badge.png",
+    "groupBadge": "/images/security/group-badge.png",
+    "items": [
+      {
+        "icon": "🛡️",
+        "title": "等保三级认证",
+        "description": "通过国家信息安全等级保护三级认证，满足政府和企业安全合规要求"
+      },
+      {
+        "icon": "🔐",
+        "title": "ISO 27001认证",
+        "description": "通过ISO/IEC 27001信息安全管理体系认证，确保信息安全管理规范"
+      },
+      {
+        "icon": "☁️",
+        "title": "私有化部署",
+        "description": "支持本地服务器和私有云部署，数据完全自主可控，满足数据不出企业要求"
+      },
+      {
+        "icon": "📋",
+        "title": "数据加密传输",
+        "description": "全链路SSL/TLS加密传输，敏感数据AES-256加密存储，保障数据安全"
+      }
+    ]
+  },
+  "ctaBanner": {
+    "title": "开始您的数据可视化之旅",
+    "subtitle": "免费下载银河数联，立即体验零代码数据大屏搭建",
+    "primaryBtn": { "text": "免费下载", "link": "#", "icon": "/images/cta/cta-download.png" },
+    "secondaryBtn": { "text": "预约演示", "link": "#", "icon": "/images/cta/cta-goto.png" },
+    "backgroundImage": "/images/cta/cta-bottom-bg.png"
+  },
+  "footer": {
+    "logo": "/images/footer/company-logo.png",
+    "qrWechat": "/images/footer/qr-wechat.png",
+    "phoneIcons": ["/images/footer/phone1.png", "/images/footer/phone2.png"],
+    "columns": [
+      {
+        "title": "产品",
+        "links": [
+          { "label": "数据大屏", "link": "#" },
+          { "label": "3D数字孪生", "link": "#" },
+          { "label": "智慧城市", "link": "#" },
+          { "label": "产品定价", "link": "#" },
+          { "label": "更新日志", "link": "#" }
+        ]
+      },
+      {
+        "title": "解决方案",
+        "links": [
+          { "label": "智慧工厂", "link": "#" },
+          { "label": "智慧城市", "link": "#" },
+          { "label": "智慧医疗", "link": "#" },
+          { "label": "智慧教育", "link": "#" },
+          { "label": "智慧能源", "link": "#" }
+        ]
+      },
+      {
+        "title": "资源",
+        "links": [
+          { "label": "模板中心", "link": "#" },
+          { "label": "教程文档", "link": "#" },
+          { "label": "API文档", "link": "#" },
+          { "label": "3D模型库", "link": "#" },
+          { "label": "社区论坛", "link": "#" }
+        ]
+      },
+      {
+        "title": "关于",
+        "links": [
+          { "label": "关于我们", "link": "#" },
+          { "label": "联系我们", "link": "#" },
+          { "label": "加入我们", "link": "#" },
+          { "label": "合作伙伴", "link": "#" },
+          { "label": "隐私政策", "link": "#" }
+        ]
+      }
+    ]
+  },
+  "caseCenter": {
+    "title": "案例中心",
+    "subtitle": "海量项目案例，可视化的最佳选择",
+    "categories": [
+      {
+        "id": "all",
+        "label": "全部"
+      },
+      {
+        "id": "smart-city",
+        "label": "智慧城市"
+      },
+      {
+        "id": "3d-map",
+        "label": "3D地图"
+      },
+      {
+        "id": "smart-park",
+        "label": "智慧园区"
+      },
+      {
+        "id": "dashboard",
+        "label": "数据大屏"
+      },
+      {
+        "id": "monitor",
+        "label": "监控大屏"
+      },
+      {
+        "id": "3d",
+        "label": "3D 场景"
+      }
+    ],
+    "cases": [
+      {
+        "id": "case-1",
+        "title": "智慧城市运营中心",
+        "category": "smart-city",
+        "image": "/images/template/template-1.jpg",
+        "description": "为某市构建城市运营管理中心大屏，整合交通、环保、市政等多源数据，实现城市态势一屏统览。",
+        "badge": "专业版",
+        "rating": "4.9",
+        "type": "数据大屏",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-2",
+        "title": "电商销售数据看板",
+        "category": "dashboard",
+        "image": "/images/template/template-2.jpg",
+        "description": "为电商企业搭建实时销售数据看板，支持多维度数据分析与可视化展示。",
+        "badge": "专业版",
+        "rating": "4.8",
+        "type": "BI 报表",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-3",
+        "title": "工厂生产监控大屏",
+        "category": "monitor",
+        "image": "/images/template/template-3.png",
+        "description": "为制造企业构建生产监控大屏，实时展示生产线状态、设备运行参数和产能数据。",
+        "badge": "",
+        "rating": "4.7",
+        "type": "监控大屏",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-4",
+        "title": "3D园区数字孪生",
+        "category": "3d-map",
+        "image": "/images/template/template-4.png",
+        "description": "为产业园区构建三维数字孪生平台，实现园区全景可视化管理和智能分析。",
+        "badge": "专业版",
+        "rating": "4.9",
+        "type": "3D 场景",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-5",
+        "title": "物流运输监控中心",
+        "category": "monitor",
+        "image": "/images/template/template-5.jpg",
+        "description": "为物流企业搭建运输监控中心，实时追踪车辆位置、货物状态和配送进度。",
+        "badge": "",
+        "rating": "4.6",
+        "type": "监控大屏",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-6",
+        "title": "医疗数据可视化",
+        "category": "smart-city",
+        "image": "/images/template/template-6.jpg",
+        "description": "为医疗机构构建数据可视化平台，整合门诊、住院、药品等多维度医疗数据。",
+        "badge": "专业版",
+        "rating": "4.8",
+        "type": "数据大屏",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-7",
+        "title": "财务分析报表",
+        "category": "dashboard",
+        "image": "/images/template/template-7.jpg",
+        "description": "为企业搭建财务分析可视化报表，支持收支、利润、现金流等多维度财务数据展示。",
+        "badge": "",
+        "rating": "4.7",
+        "type": "BI 报表",
+        "previewUrl": ""
+      },
+      {
+        "id": "case-8",
+        "title": "智慧园区管理平台",
+        "category": "smart-park",
+        "image": "/images/template/template-8.jpg",
+        "description": "为产业园区打造一体化管理平台，覆盖安防、能耗、物业、招商等核心业务。",
+        "badge": "专业版",
+        "rating": "4.9",
+        "type": "智慧园区",
+        "previewUrl": ""
+      }
+    ]
+  },
+  "companyInfo": {
+    "name": "银河数联",
+    "fullName": "福州银河数联网络科技有限公司",
+    "englishName": "Fuzhou Galaxy Digital Network Technology Co., Ltd.",
+    "slogan": "物联网与数字技术服务专家",
+    "description": "福州银河数联网络科技有限公司成立于2023年，是一家专注于物联网技术服务、人工智能软件开发、数字技术服务的国家高新技术企业。公司致力于为各行业提供智慧城市、数字孪生、数据可视化等数字化解决方案。",
+    "founded": "2023-02-20",
+    "registeredCapital": "100万元",
+    "employees": "少于50人",
+    "address": "福建省闽侯县上街镇科技东路11号网讯智慧中心B楼3层308-01",
+    "phone": "13313789712",
+    "email": "contact@yinheShulian.com",
+    "website": "https://www.yinheShulian.com",
+    "wechatQrCode": "/images/footer/qr-wechat.png",
+    "socialMedia": {
+      "wechat": "yinheShulian",
+      "weibo": "",
+      "github": "",
+      "bilibili": ""
+    },
+    "icp": "闽ICP备2024036463号",
+    "copyright": "Copyright 2023-2026 福州银河数联网络科技有限公司 版权所有",
+    "businessScope": "物联网技术服务；物联网技术研发；人工智能基础软件开发；人工智能应用软件开发；智能机器人的研发；网络与信息安全软件开发；软件开发；数字技术服务；信息技术咨询服务；5G通信技术服务；科技推广和应用服务；技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广；数字文化创意软件开发；互联网安全服务；互联网数据服务；网络技术服务；软件外包服务",
+    "legalPerson": "张冬冬",
+    "unifiedSocialCreditCode": "91350102MAC9KF7B1Q",
+    "industry": "软件和信息技术服务业",
+    "certifications": ["高新技术企业", "科技型中小企业"]
+  }
+}

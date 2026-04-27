@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>后台管理 - 银河数联</title>
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <!-- 侧边栏 -->
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <div class="sidebar-header">
+        <h2>后台管理</h2>
+        <button class="sidebar-close" onclick="toggleSidebar()">&times;</button>
+      </div>
+      <nav class="sidebar-nav">
+        <ul>
+          <li><a href="#" class="nav-item active" data-section="contactSettings" onclick="switchSection('contactSettings', this)">
+            <span class="nav-icon">&#128222;</span> 联系方式设置
+          </a></li>
+          <li><a href="#" class="nav-item" data-section="wechatQr" onclick="switchSection('wechatQr', this)">
+            <span class="nav-icon">&#128247;</span> 微信二维码
+          </a></li>
+          <li><a href="#" class="nav-item" data-section="heroConfig" onclick="switchSection('heroConfig', this)">
+            <span class="nav-icon">&#127968;</span> 首页配置
+          </a></li>
+          <li><a href="#" class="nav-item" data-section="industryExp" onclick="switchSection('industryExp', this)">
+            <span class="nav-icon">&#127981;</span> 项目经验
+          </a></li>
+          <li><a href="#" class="nav-item" data-section="caseCenter" onclick="switchSection('caseCenter', this)">
+            <span class="nav-icon">&#128444;</span> 案例中心
+          </a></li>
+          <li><a href="#" class="nav-item" data-section="jsonEditor" onclick="switchSection('jsonEditor', this)">
+            <span class="nav-icon">&#128196;</span> 高级JSON编辑
+          </a></li>
+          <li class="nav-divider"></li>
+          <li><a href="#" class="nav-item" data-section="fileManager" onclick="switchSection('fileManager', this)">
+            <span class="nav-icon">&#128193;</span> 文件管理
+          </a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- 主内容区 -->
+    <main class="admin-main">
+      <!-- 顶部栏 -->
+      <header class="admin-header">
+        <div class="header-left">
+          <button class="sidebar-toggle" onclick="toggleSidebar()">&#9776;</button>
+          <h1 id="section-title">公告横幅</h1>
+        </div>
+        <div class="header-right">
+          <a href="/" class="btn btn-sm" target="_blank">&#128065; 查看官网</a>
+          <button class="btn btn-primary btn-sm" onclick="saveContent()">&#128190; 保存全部</button>
+        </div>
+      </header>
+
+      <!-- 内容编辑区 -->
+      <div class="admin-content" id="admin-content">
+        <!-- 加载状态 -->
+        <div class="loading-state" id="loading-state">
+          <div class="spinner"></div>
+          <p>正在加载内容...</p>
+        </div>
+
+        <!-- 编辑区域（动态生成） -->
+        <div class="edit-area" id="edit-area" style="display:none;"></div>
+
+        <!-- 可视化表单编辑区域 -->
+        <div class="form-edit-area" id="form-edit-area" style="display:none;"></div>
+
+        <!-- 文件管理区域 -->
+        <div class="file-manager-area" id="file-manager-area" style="display:none;">
+          <div class="upload-zone">
+            <h3>上传文件</h3>
+            <div class="upload-dropzone" id="upload-dropzone">
+              <p>&#128228; 拖拽文件到此处或点击上传</p>
+              <p class="upload-hint">支持图片（JPG、PNG、GIF、WebP、SVG）和视频（MP4、WebM、AVI、MOV），最大100MB</p>
+              <input type="file" id="file-input" accept="image/*,video/*" style="display:none;">
+            </div>
+          </div>
+          <div class="file-list-section">
+            <h3>已上传文件</h3>
+            <div class="file-list" id="file-list"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Toast 通知 -->
+      <div class="toast-container" id="toast-container"></div>
+    </main>
+  </div>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>
